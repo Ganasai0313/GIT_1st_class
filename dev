@@ -1,0 +1,6 @@
+
+Feature	git merge	git rebase
+Commit History	Preserves exact chronological history and branching structure.	Rewrites history by creating brand-new commit hashes.
+Graph Structure	Non-linear (shows branch splits and merge points).	Clean and linear (looks like all work happened sequentially).
+Extra Commits	Creates an extra merge commit tying the two branches together.
+
